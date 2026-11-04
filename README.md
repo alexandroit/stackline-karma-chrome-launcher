@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/karma-chrome-launcher/)** | **[npm](https://www.npmjs.com/package/@stackline/karma-chrome-launcher)** | **[Issues](https://github.com/alexandroit/stackline-karma-chrome-launcher/issues)** | **[Repository](https://github.com/alexandroit/stackline-karma-chrome-launcher)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/karma-chrome-launcher@1.0.2` |
+| Package | `@stackline/karma-chrome-launcher@1.0.3` |
 | API target | `karma-chrome-launcher@3.2.0` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
