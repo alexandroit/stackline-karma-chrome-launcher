@@ -1,6 +1,6 @@
 {
   "name": "@stackline/karma-chrome-launcher",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "A Karma plugin. Launcher for Chrome and Chrome Canary.",
   "main": "index.js",
   "scripts": {
@@ -30,7 +30,7 @@
     "chai": "4.5.0",
     "sinon": "22.1.0",
     "mocha": "12.0.2",
-    "karma": "6.4.4",
+    "karma": "npm:@stackline/karma@2.0.0",
     "karma-mocha": "2.0.1"
   },
   "contributors": [
@@ -94,7 +94,8 @@
     "registry": "https://registry.npmjs.org"
   },
   "overrides": {
-    "glob@>=9 <14.0.3": "14.0.3",
-    "minimatch@>=7 <11.0.4": "11.0.4"
+    "karma": "$karma",
+    "glob@>=9 <14.0.9": "14.0.9",
+    "minimatch@>=7 <11.0.18": "11.0.18"
   }
 }
